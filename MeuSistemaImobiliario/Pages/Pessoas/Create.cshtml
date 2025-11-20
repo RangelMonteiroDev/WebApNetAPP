@@ -1,0 +1,68 @@
+@page
+@model MeuSistemaImobiliario.Pages_Pessoas.CreateModel
+
+        @{
+        ViewData["Title"] = "Create";
+        }
+        
+        <h1>Create</h1>
+        
+    <h4>Pessoas</h4>
+    <hr />
+    <div class="row">
+    <div class="col-md-4">
+    <form method="post">
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <span class="text-danger">*</span>
+                <label asp-for="Pessoas.Name" class="control-label"></label>
+                <input asp-for="Pessoas.Name" class="form-control" />
+                <span asp-validation-for="Pessoas.Name" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <span class="text-danger">*</span>
+                <label asp-for="Pessoas.Cpf" class="control-label"></label>
+                <input asp-for="Pessoas.Cpf" class="form-control" />
+                <span asp-validation-for="Pessoas.Cpf" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <span class="text-danger">*</span>
+                <label asp-for="Pessoas.Nascimento" class="control-label"></label>
+                <input asp-for="Pessoas.Nascimento" class="form-control" />
+                <span asp-validation-for="Pessoas.Nascimento" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <span class="text-danger">*</span>
+                <label asp-for="Pessoas.PessoaTipoID" class="control-label"></label>
+                <select asp-for="Pessoas.PessoaTipoID" class ="form-control" asp-items="ViewBag.PessoaTipoID"></select>
+                <span asp-validation-for="Pessoas.PessoaTipoID"></span>
+            </div>
+            <div class="form-group">
+                <span class="text-danger">*</span>
+                <label asp-for="Pessoas.UsuarioID" class="control-label"></label>
+                <select asp-for="Pessoas.UsuarioID" class ="form-control" asp-items="ViewBag.UsuarioID"></select>
+                <span asp-validation-for="Pessoas.UsuarioID"></span>
+            </div>
+            <div class="form-group">
+                <span class="text-danger">*</span>
+                <label asp-for="Pessoas.AtualizadoEm" class="control-label"></label>
+                <input asp-for="Pessoas.AtualizadoEm" class="form-control" />
+                <span asp-validation-for="Pessoas.AtualizadoEm" class="text-danger"></span>
+            </div>
+            <div class="form-group form-check">
+                <span class="text-danger">*</span>
+                <label class="form-check-label">
+                    <input class="form-check-input" asp-for="Pessoas.Ativo" /> @Html.DisplayNameFor(model => model.Pessoas.Ativo)
+                </label>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-page="Index">Back to List</a>
+</div>
+

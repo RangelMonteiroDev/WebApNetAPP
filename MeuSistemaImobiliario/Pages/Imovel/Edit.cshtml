@@ -1,0 +1,76 @@
+@page
+@model MeuSistemaImobiliario.Pages_Imovel.EditModel
+
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<h1>Edit</h1>
+
+<h4>Imovel</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="Imovel.ImovelID" />
+            <div class="form-group">
+                <span class="text-danger">*</span>
+                <label asp-for="Imovel.Endereco" class="control-label"></label>
+                <input asp-for="Imovel.Endereco" class="form-control" />
+                <span asp-validation-for="Imovel.Endereco" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <span class="text-danger">*</span>
+                <label asp-for="Imovel.Valor" class="control-label"></label>
+                <input asp-for="Imovel.Valor" class="form-control" />
+                <span asp-validation-for="Imovel.Valor" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                
+                <label asp-for="Imovel.Area" class="control-label"></label>
+                <input asp-for="Imovel.Area" class="form-control" />
+                <span asp-validation-for="Imovel.Area" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                
+                <span class="text-danger">*</span>
+                <label asp-for="Imovel.PessoaID" class="control-label"></label>
+                <select asp-for="Imovel.PessoaID" class ="form-control" asp-items="ViewBag.PessoaID"></select>
+                <span asp-validation-for="Imovel.PessoaID"></span>
+            </div>
+            <div class="form-group">
+                <span class="text-danger">*</span>
+                <label asp-for="Imovel.ImovelTipoID" class="control-label"></label>
+                <select asp-for="Imovel.ImovelTipoID" class ="form-control" asp-items="ViewBag.ImovelTipoID"></select>
+                <span asp-validation-for="Imovel.ImovelTipoID"></span>
+            </div>
+            <div class="form-group">
+                <span class="text-danger">*</span>
+                <label asp-for="Imovel.AtualizadoEm" class="control-label"></label>
+                <input asp-for="Imovel.AtualizadoEm" class="form-control" />
+                <span asp-validation-for="Imovel.AtualizadoEm" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <span class="text-danger">*</span>
+                <label asp-for="Imovel.UsuarioID" class="control-label"></label>
+                <select asp-for="Imovel.UsuarioID" class ="form-control" asp-items="ViewBag.UsuarioID"></select>
+                <span asp-validation-for="Imovel.UsuarioID"></span>
+            </div>
+            <div class="form-group form-check">
+                <span class="text-danger">*</span>
+                <label class="form-check-label">
+                    <input class="form-check-input" asp-for="Imovel.Disponivel" /> @Html.DisplayNameFor(model => model.Imovel.Disponivel)
+                </label>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-page="./Index">Back to List</a>
+</div>
+

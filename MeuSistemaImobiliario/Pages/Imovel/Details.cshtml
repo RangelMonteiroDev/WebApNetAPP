@@ -1,0 +1,67 @@
+@page
+@model MeuSistemaImobiliario.Pages_Imovel.DetailsModel
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+<h1>Details</h1>
+
+<div>
+    <h4>Imovel</h4>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Imovel.Endereco)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Imovel.Endereco)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Imovel.Valor)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Imovel.Valor)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Imovel.Area)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Imovel.Area)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Imovel.PessoaID)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Imovel.PessoaID)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Imovel.ImovelTipoID)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Imovel.ImovelTipoID)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Imovel.AtualizadoEm)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Imovel.AtualizadoEm)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Imovel.UsuarioID)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Imovel.UsuarioID)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Imovel.Disponivel)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Imovel.Disponivel)
+        </dd>
+    </dl>
+</div>
+<div>
+    <a asp-page="./Edit" asp-route-id="@Model.Imovel.ImovelID">Edit</a> |
+    <a asp-page="./Index">Back to List</a>
+</div>
